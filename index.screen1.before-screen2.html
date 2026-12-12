@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KissanSetu AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="vbg" aria-hidden="true"><video id="v1" muted playsinline preload="auto"></video><video id="v2" muted playsinline preload="auto"></video></div>
+<div id="vshade"></div>
+<div id="scrim"></div>
+<div id="veil"></div>
+<button id="skip" type="button">Skip intro</button>
+<main id="intro">
+  <svg id="mark" class="mark" viewBox="0 0 120 140" aria-label="KissanSetu AI logo">
+    <path id="arc" d="M18 130 Q60 100 102 130" fill="none" stroke="#b7e35a" stroke-width="2.4" stroke-linecap="round" opacity=".75"/>
+    <ellipse id="seed" cx="60" cy="118" rx="10" ry="6.5" fill="#d89a45"/>
+    <path id="stem" d="M60 112 C60 92 60 70 60 44" fill="none" stroke="#9fdc57" stroke-width="3.2" stroke-linecap="round"/>
+    <path id="l1" class="lf" d="M60 86 C38 85 26 70 24 52 C46 52 58 66 60 86Z" fill="#4f9a3a"/>
+    <path id="l2" class="lf" d="M60 66 C82 64 96 50 98 32 C76 32 62 46 60 66Z" fill="#7cc443"/>
+    <path id="l3" class="lf" d="M60 46 C51 36 53 24 60 12 C67 24 69 36 60 46Z" fill="#c4ec6a"/>
+  </svg>
+  <h1 class="rv" id="t1">Kissan<b>Setu</b> <b style="font-weight:500;font-size:.5em;vertical-align:.5em;letter-spacing:.1em">AI</b></h1>
+  <div class="tag rv" id="t2">Grow. Decide. Prosper.</div>
+  <p class="sub rv" id="t3">Smarter agricultural decisions. Better opportunities. Higher profits.</p>
+  <button class="cta rv" id="t4" type="button">Explore KissanSetu <span>&rarr;</span></button>
+</main>
+<div id="next" role="status"><p>Next screen coming soon</p><button id="back" type="button">Return to the farm</button></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
